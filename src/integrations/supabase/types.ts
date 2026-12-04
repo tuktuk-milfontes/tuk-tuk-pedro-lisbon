@@ -14,7 +14,138 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      booking_requests: {
+        Row: {
+          created_at: string
+          email: string
+          hotel_pickup: boolean
+          id: string
+          language: string
+          name: string
+          notes: string | null
+          passengers: number
+          phone: string
+          pickup_location: string | null
+          preferred_date: string
+          preferred_time: string
+          site_language: string
+          status: string
+          tour: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          email: string
+          hotel_pickup?: boolean
+          id?: string
+          language: string
+          name: string
+          notes?: string | null
+          passengers: number
+          phone: string
+          pickup_location?: string | null
+          preferred_date: string
+          preferred_time: string
+          site_language?: string
+          status?: string
+          tour: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          hotel_pickup?: boolean
+          id?: string
+          language?: string
+          name?: string
+          notes?: string | null
+          passengers?: number
+          phone?: string
+          pickup_location?: string | null
+          preferred_date?: string
+          preferred_time?: string
+          site_language?: string
+          status?: string
+          tour?: string
+        }
+        Relationships: []
+      }
+      contact_messages: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          message: string
+          name: string
+          phone: string | null
+          site_language: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          message: string
+          name: string
+          phone?: string | null
+          site_language?: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          message?: string
+          name?: string
+          phone?: string | null
+          site_language?: string
+        }
+        Relationships: []
+      }
+      custom_tour_requests: {
+        Row: {
+          created_at: string
+          duration: string
+          email: string
+          id: string
+          language: string
+          name: string
+          notes: string | null
+          passengers: number
+          phone: string | null
+          places: string
+          preferred_date: string
+          site_language: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          duration: string
+          email: string
+          id?: string
+          language: string
+          name: string
+          notes?: string | null
+          passengers: number
+          phone?: string | null
+          places: string
+          preferred_date: string
+          site_language?: string
+        }
+        Update: {
+          created_at?: string
+          duration?: string
+          email?: string
+          id?: string
+          language?: string
+          name?: string
+          notes?: string | null
+          passengers?: number
+          phone?: string | null
+          places?: string
+          preferred_date?: string
+          site_language?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
