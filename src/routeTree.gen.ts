@@ -10,33 +10,216 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as Char123LangChar125IndexRouteImport } from './routes/{-$lang}/index'
+import { Route as Char123LangChar125AboutRouteImport } from './routes/{-$lang}/about'
+import { Route as Char123LangChar125BookingRouteImport } from './routes/{-$lang}/booking'
+import { Route as Char123LangChar125ContactRouteImport } from './routes/{-$lang}/contact'
+import { Route as Char123LangChar125CookiesRouteImport } from './routes/{-$lang}/cookies'
+import { Route as Char123LangChar125FleetRouteImport } from './routes/{-$lang}/fleet'
+import { Route as Char123LangChar125GalleryRouteImport } from './routes/{-$lang}/gallery'
+import { Route as Char123LangChar125PrivacyRouteImport } from './routes/{-$lang}/privacy'
+import { Route as Char123LangChar125ReviewsRouteImport } from './routes/{-$lang}/reviews'
+import { Route as Char123LangChar125TermsRouteImport } from './routes/{-$lang}/terms'
+import { Route as Char123LangChar125ToursIndexRouteImport } from './routes/{-$lang}/tours.index'
+import { Route as Char123LangChar125ToursAlfamaRouteImport } from './routes/{-$lang}/tours.alfama'
+import { Route as Char123LangChar125ToursCustomRouteImport } from './routes/{-$lang}/tours.custom'
+import { Route as Char123LangChar125ToursSpecialRouteImport } from './routes/{-$lang}/tours.special'
 
 const Char123LangChar125IndexRoute = Char123LangChar125IndexRouteImport.update({
   id: '/{-$lang}/',
   path: '/{-$lang}/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Char123LangChar125AboutRoute = Char123LangChar125AboutRouteImport.update({
+  id: '/{-$lang}/about',
+  path: '/{-$lang}/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char123LangChar125BookingRoute =
+  Char123LangChar125BookingRouteImport.update({
+    id: '/{-$lang}/booking',
+    path: '/{-$lang}/booking',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125ContactRoute =
+  Char123LangChar125ContactRouteImport.update({
+    id: '/{-$lang}/contact',
+    path: '/{-$lang}/contact',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125CookiesRoute =
+  Char123LangChar125CookiesRouteImport.update({
+    id: '/{-$lang}/cookies',
+    path: '/{-$lang}/cookies',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125FleetRoute = Char123LangChar125FleetRouteImport.update({
+  id: '/{-$lang}/fleet',
+  path: '/{-$lang}/fleet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char123LangChar125GalleryRoute =
+  Char123LangChar125GalleryRouteImport.update({
+    id: '/{-$lang}/gallery',
+    path: '/{-$lang}/gallery',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125PrivacyRoute =
+  Char123LangChar125PrivacyRouteImport.update({
+    id: '/{-$lang}/privacy',
+    path: '/{-$lang}/privacy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125ReviewsRoute =
+  Char123LangChar125ReviewsRouteImport.update({
+    id: '/{-$lang}/reviews',
+    path: '/{-$lang}/reviews',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125TermsRoute = Char123LangChar125TermsRouteImport.update({
+  id: '/{-$lang}/terms',
+  path: '/{-$lang}/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char123LangChar125ToursIndexRoute =
+  Char123LangChar125ToursIndexRouteImport.update({
+    id: '/{-$lang}/tours/',
+    path: '/{-$lang}/tours/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125ToursAlfamaRoute =
+  Char123LangChar125ToursAlfamaRouteImport.update({
+    id: '/{-$lang}/tours/alfama',
+    path: '/{-$lang}/tours/alfama',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125ToursCustomRoute =
+  Char123LangChar125ToursCustomRouteImport.update({
+    id: '/{-$lang}/tours/custom',
+    path: '/{-$lang}/tours/custom',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char123LangChar125ToursSpecialRoute =
+  Char123LangChar125ToursSpecialRouteImport.update({
+    id: '/{-$lang}/tours/special',
+    path: '/{-$lang}/tours/special',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
+  '/{-$lang}/about': typeof Char123LangChar125AboutRoute
+  '/{-$lang}/booking': typeof Char123LangChar125BookingRoute
+  '/{-$lang}/contact': typeof Char123LangChar125ContactRoute
+  '/{-$lang}/cookies': typeof Char123LangChar125CookiesRoute
+  '/{-$lang}/fleet': typeof Char123LangChar125FleetRoute
+  '/{-$lang}/gallery': typeof Char123LangChar125GalleryRoute
+  '/{-$lang}/privacy': typeof Char123LangChar125PrivacyRoute
+  '/{-$lang}/reviews': typeof Char123LangChar125ReviewsRoute
+  '/{-$lang}/terms': typeof Char123LangChar125TermsRoute
   '/{-$lang}/': typeof Char123LangChar125IndexRoute
+  '/{-$lang}/tours/alfama': typeof Char123LangChar125ToursAlfamaRoute
+  '/{-$lang}/tours/custom': typeof Char123LangChar125ToursCustomRoute
+  '/{-$lang}/tours/special': typeof Char123LangChar125ToursSpecialRoute
+  '/{-$lang}/tours/': typeof Char123LangChar125ToursIndexRoute
 }
 export interface FileRoutesByTo {
+  '/{-$lang}/about': typeof Char123LangChar125AboutRoute
+  '/{-$lang}/booking': typeof Char123LangChar125BookingRoute
+  '/{-$lang}/contact': typeof Char123LangChar125ContactRoute
+  '/{-$lang}/cookies': typeof Char123LangChar125CookiesRoute
+  '/{-$lang}/fleet': typeof Char123LangChar125FleetRoute
+  '/{-$lang}/gallery': typeof Char123LangChar125GalleryRoute
+  '/{-$lang}/privacy': typeof Char123LangChar125PrivacyRoute
+  '/{-$lang}/reviews': typeof Char123LangChar125ReviewsRoute
+  '/{-$lang}/terms': typeof Char123LangChar125TermsRoute
   '/{-$lang}': typeof Char123LangChar125IndexRoute
+  '/{-$lang}/tours/alfama': typeof Char123LangChar125ToursAlfamaRoute
+  '/{-$lang}/tours/custom': typeof Char123LangChar125ToursCustomRoute
+  '/{-$lang}/tours/special': typeof Char123LangChar125ToursSpecialRoute
+  '/{-$lang}/tours': typeof Char123LangChar125ToursIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
+  '/{-$lang}/about': typeof Char123LangChar125AboutRoute
+  '/{-$lang}/booking': typeof Char123LangChar125BookingRoute
+  '/{-$lang}/contact': typeof Char123LangChar125ContactRoute
+  '/{-$lang}/cookies': typeof Char123LangChar125CookiesRoute
+  '/{-$lang}/fleet': typeof Char123LangChar125FleetRoute
+  '/{-$lang}/gallery': typeof Char123LangChar125GalleryRoute
+  '/{-$lang}/privacy': typeof Char123LangChar125PrivacyRoute
+  '/{-$lang}/reviews': typeof Char123LangChar125ReviewsRoute
+  '/{-$lang}/terms': typeof Char123LangChar125TermsRoute
   '/{-$lang}/': typeof Char123LangChar125IndexRoute
+  '/{-$lang}/tours/alfama': typeof Char123LangChar125ToursAlfamaRoute
+  '/{-$lang}/tours/custom': typeof Char123LangChar125ToursCustomRoute
+  '/{-$lang}/tours/special': typeof Char123LangChar125ToursSpecialRoute
+  '/{-$lang}/tours/': typeof Char123LangChar125ToursIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/{-$lang}/'
+  fullPaths:
+    | '/{-$lang}/about'
+    | '/{-$lang}/booking'
+    | '/{-$lang}/contact'
+    | '/{-$lang}/cookies'
+    | '/{-$lang}/fleet'
+    | '/{-$lang}/gallery'
+    | '/{-$lang}/privacy'
+    | '/{-$lang}/reviews'
+    | '/{-$lang}/terms'
+    | '/{-$lang}/'
+    | '/{-$lang}/tours/alfama'
+    | '/{-$lang}/tours/custom'
+    | '/{-$lang}/tours/special'
+    | '/{-$lang}/tours/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/{-$lang}'
-  id: '__root__' | '/{-$lang}/'
+  to:
+    | '/{-$lang}/about'
+    | '/{-$lang}/booking'
+    | '/{-$lang}/contact'
+    | '/{-$lang}/cookies'
+    | '/{-$lang}/fleet'
+    | '/{-$lang}/gallery'
+    | '/{-$lang}/privacy'
+    | '/{-$lang}/reviews'
+    | '/{-$lang}/terms'
+    | '/{-$lang}'
+    | '/{-$lang}/tours/alfama'
+    | '/{-$lang}/tours/custom'
+    | '/{-$lang}/tours/special'
+    | '/{-$lang}/tours'
+  id:
+    | '__root__'
+    | '/{-$lang}/about'
+    | '/{-$lang}/booking'
+    | '/{-$lang}/contact'
+    | '/{-$lang}/cookies'
+    | '/{-$lang}/fleet'
+    | '/{-$lang}/gallery'
+    | '/{-$lang}/privacy'
+    | '/{-$lang}/reviews'
+    | '/{-$lang}/terms'
+    | '/{-$lang}/'
+    | '/{-$lang}/tours/alfama'
+    | '/{-$lang}/tours/custom'
+    | '/{-$lang}/tours/special'
+    | '/{-$lang}/tours/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  Char123LangChar125AboutRoute: typeof Char123LangChar125AboutRoute
+  Char123LangChar125BookingRoute: typeof Char123LangChar125BookingRoute
+  Char123LangChar125ContactRoute: typeof Char123LangChar125ContactRoute
+  Char123LangChar125CookiesRoute: typeof Char123LangChar125CookiesRoute
+  Char123LangChar125FleetRoute: typeof Char123LangChar125FleetRoute
+  Char123LangChar125GalleryRoute: typeof Char123LangChar125GalleryRoute
+  Char123LangChar125PrivacyRoute: typeof Char123LangChar125PrivacyRoute
+  Char123LangChar125ReviewsRoute: typeof Char123LangChar125ReviewsRoute
+  Char123LangChar125TermsRoute: typeof Char123LangChar125TermsRoute
   Char123LangChar125IndexRoute: typeof Char123LangChar125IndexRoute
+  Char123LangChar125ToursAlfamaRoute: typeof Char123LangChar125ToursAlfamaRoute
+  Char123LangChar125ToursCustomRoute: typeof Char123LangChar125ToursCustomRoute
+  Char123LangChar125ToursSpecialRoute: typeof Char123LangChar125ToursSpecialRoute
+  Char123LangChar125ToursIndexRoute: typeof Char123LangChar125ToursIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +231,115 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char123LangChar125IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/{-$lang}/about': {
+      id: '/{-$lang}/about'
+      path: '/{-$lang}/about'
+      fullPath: '/{-$lang}/about'
+      preLoaderRoute: typeof Char123LangChar125AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/booking': {
+      id: '/{-$lang}/booking'
+      path: '/{-$lang}/booking'
+      fullPath: '/{-$lang}/booking'
+      preLoaderRoute: typeof Char123LangChar125BookingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/contact': {
+      id: '/{-$lang}/contact'
+      path: '/{-$lang}/contact'
+      fullPath: '/{-$lang}/contact'
+      preLoaderRoute: typeof Char123LangChar125ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/cookies': {
+      id: '/{-$lang}/cookies'
+      path: '/{-$lang}/cookies'
+      fullPath: '/{-$lang}/cookies'
+      preLoaderRoute: typeof Char123LangChar125CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/fleet': {
+      id: '/{-$lang}/fleet'
+      path: '/{-$lang}/fleet'
+      fullPath: '/{-$lang}/fleet'
+      preLoaderRoute: typeof Char123LangChar125FleetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/gallery': {
+      id: '/{-$lang}/gallery'
+      path: '/{-$lang}/gallery'
+      fullPath: '/{-$lang}/gallery'
+      preLoaderRoute: typeof Char123LangChar125GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/privacy': {
+      id: '/{-$lang}/privacy'
+      path: '/{-$lang}/privacy'
+      fullPath: '/{-$lang}/privacy'
+      preLoaderRoute: typeof Char123LangChar125PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/reviews': {
+      id: '/{-$lang}/reviews'
+      path: '/{-$lang}/reviews'
+      fullPath: '/{-$lang}/reviews'
+      preLoaderRoute: typeof Char123LangChar125ReviewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/terms': {
+      id: '/{-$lang}/terms'
+      path: '/{-$lang}/terms'
+      fullPath: '/{-$lang}/terms'
+      preLoaderRoute: typeof Char123LangChar125TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/tours/': {
+      id: '/{-$lang}/tours/'
+      path: '/{-$lang}/tours'
+      fullPath: '/{-$lang}/tours/'
+      preLoaderRoute: typeof Char123LangChar125ToursIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/tours/alfama': {
+      id: '/{-$lang}/tours/alfama'
+      path: '/{-$lang}/tours/alfama'
+      fullPath: '/{-$lang}/tours/alfama'
+      preLoaderRoute: typeof Char123LangChar125ToursAlfamaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/tours/custom': {
+      id: '/{-$lang}/tours/custom'
+      path: '/{-$lang}/tours/custom'
+      fullPath: '/{-$lang}/tours/custom'
+      preLoaderRoute: typeof Char123LangChar125ToursCustomRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/tours/special': {
+      id: '/{-$lang}/tours/special'
+      path: '/{-$lang}/tours/special'
+      fullPath: '/{-$lang}/tours/special'
+      preLoaderRoute: typeof Char123LangChar125ToursSpecialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
+  Char123LangChar125AboutRoute: Char123LangChar125AboutRoute,
+  Char123LangChar125BookingRoute: Char123LangChar125BookingRoute,
+  Char123LangChar125ContactRoute: Char123LangChar125ContactRoute,
+  Char123LangChar125CookiesRoute: Char123LangChar125CookiesRoute,
+  Char123LangChar125FleetRoute: Char123LangChar125FleetRoute,
+  Char123LangChar125GalleryRoute: Char123LangChar125GalleryRoute,
+  Char123LangChar125PrivacyRoute: Char123LangChar125PrivacyRoute,
+  Char123LangChar125ReviewsRoute: Char123LangChar125ReviewsRoute,
+  Char123LangChar125TermsRoute: Char123LangChar125TermsRoute,
   Char123LangChar125IndexRoute: Char123LangChar125IndexRoute,
+  Char123LangChar125ToursAlfamaRoute: Char123LangChar125ToursAlfamaRoute,
+  Char123LangChar125ToursCustomRoute: Char123LangChar125ToursCustomRoute,
+  Char123LangChar125ToursSpecialRoute: Char123LangChar125ToursSpecialRoute,
+  Char123LangChar125ToursIndexRoute: Char123LangChar125ToursIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

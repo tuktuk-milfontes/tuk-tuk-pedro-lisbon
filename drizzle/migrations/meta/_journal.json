@@ -8,6 +8,13 @@
       "when": 1796392092237,
       "tag": "0000_create_request_tables",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796482980958,
+      "tag": "0001_allow_public_requests",
+      "breakpoints": true
     }
   ]
 }
